@@ -13,7 +13,7 @@
 :root[data-theme="dark"]{--bg:#17131a;--alt:#201a24;--ink:#f3eef6;--muted:#b9b0c1;--pink:#ff6fb8;--pinkink:#2a0a1a;--line:#352c3b;--wa:#4cd47f;--plum:#120d14;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;padding-bottom:calc(4.5rem + env(safe-area-inset-bottom,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
 img{max-width:100%;display:block}
 a{color:var(--pink)}
 :focus-visible{outline:3px solid var(--pink);outline-offset:3px}
@@ -41,9 +41,9 @@ h3{font-size:1.1rem;font-weight:800}
 .panel .tag{font-size:1.3rem;font-weight:700;margin:.2rem 0 .3rem;color:#ffe0f1}
 .panel p{margin:0 0 1.1rem}
 @media(max-width:40rem){
- .hero img{height:min(84svh,38rem);object-position:62% 50%}
+ .hero img{height:min(74svh,30rem);object-position:62% 50%}
  .panel{padding-bottom:1.25rem}
- .panel .btns .btn{flex:1 1 42%;text-align:center;padding:.8rem .6rem}
+ .panel .btns .btn{flex:1 1 42%;text-align:center;padding:.65rem .5rem}
  .panel .btns .btn.ghost{flex-basis:100%}
 }
 .btns{display:flex;flex-wrap:wrap;gap:.6rem}
@@ -106,12 +106,34 @@ footer{background:var(--plum);color:#eadfe7;padding:2rem 0;font-size:.95rem}
 footer a{color:#ffb8dd}
 footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 3rem;justify-content:space-between}
 
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
-.bar a{flex:1;text-align:center;padding:.7rem .5rem;border-radius:2rem;font-weight:800;text-decoration:none;background:var(--pink);color:var(--pinkink)}
-.bar a.wa{background:var(--wa);color:#fff}
-:root[data-theme="dark"] .bar a.wa{color:#06210f}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bar a.wa{color:#06210f}}
-@media(min-width:48rem){.bar{display:none}body{padding-bottom:0}}
+@media(max-width:40rem){
+ body{font-size:.94rem;line-height:1.55}
+ .wrap{padding:0 1rem}
+ .top .wrap{padding-top:.5rem;padding-bottom:.5rem}
+ .brand{font-size:1.4rem}
+ .panel{padding-left:1rem;padding-right:1rem}
+ .panel h1{font-size:.95rem}
+ .panel h1 .script{font-size:3.3rem}
+ .panel .tag{font-size:1.02rem}
+ .panel p{font-size:.92rem;margin-bottom:.8rem}
+ .btn{font-size:.9rem}
+ .facts{font-size:.9rem}
+ .facts .wrap{gap:.5rem;padding-top:.8rem;padding-bottom:.8rem}
+ section{padding:2.1rem 0}
+ h2{font-size:1.3rem;margin-bottom:.9rem}
+ h3{font-size:1rem}
+ .vals li{font-size:1rem;margin:.4rem 0}
+ dl.svc{grid-template-columns:1fr 1fr;gap:1rem}
+ dl.svc dt{font-size:.95rem}
+ dl.svc dd{font-size:.88rem}
+ .gallery{grid-template-columns:1fr 1fr;gap:.5rem}
+ .gallery figcaption{font-size:.8rem}
+ .card{padding:1rem}
+ .big{font-size:1.2rem}
+ .legal{padding:1.5rem 0;font-size:.88rem}
+ .legal h2{font-size:1.15rem}
+ footer{font-size:.85rem;padding:1.5rem 0}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -237,7 +259,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 3rem;justify-content:space-bet
   <div><a href="#impressum">Impressum</a><br><a href="#datenschutz">Datenschutz</a></div>
 </div></footer>
 
-<div class="bar"><a href="tel:+4915755708612">Anrufen</a><a class="wa" href="https://wa.me/4915755708612" target="_blank" rel="noopener">WhatsApp</a></div>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </body>
 </html>
